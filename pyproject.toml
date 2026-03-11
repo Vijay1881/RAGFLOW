@@ -187,9 +187,6 @@ packages = [
     'agent',
     'api',
     'deepdoc',
-    'graphrag',
-    'intergrations.chatgpt-on-wechat.plugins',
-    'mcp.server',
     'rag',
     'sdk.python.ragflow_sdk',
 ]
